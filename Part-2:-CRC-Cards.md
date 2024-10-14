@@ -14,7 +14,6 @@
 | edit user information            |               |
 | edit notification preferences    |               |
 | remove / edit profile picture    |               |
-|----------------------------------|---------------|
 
 ### Entrant
 |            Responsibilities              | Collaborators  |
@@ -32,7 +31,6 @@
 | accept / decline invitation              |                |
 | scan qr code to view / join event        |                |
 | create / login with device ID            |                |
-|------------------------------------------|----------------|
 
 ### Organizer
 |                Responsibilities                   | Collaborators |
@@ -53,7 +51,6 @@
 | Draw specified number of entrants from pool       |               |
 | Draw replacement if entrant declines invitation   |               |
 | Remove Entrants from pool                         |               |
-|---------------------------------------------------|---------------|
 
 ### Admin
 |                Responsibilities                   | Collaborators |
@@ -67,7 +64,6 @@
 | remove event images if they violate app policies  |               |
 | remove user profile photo if it violates policies |               |
 | remove QR code data associated with events        |               |
-|---------------------------------------------------|---------------|
 
 
 
@@ -79,7 +75,6 @@
 | Contains waiting list of entrants                  | Entrant       |
 | Choose number of entrants to be invited to sign up | Firebase      |
 | Send notifications automaticall                    |               |
-|----------------------------------------------------|---------------|
 
 ### Event
 |            Responsibilities              | Collaborators |
@@ -91,7 +86,6 @@
 | Event Description                        |               |
 | Number of participants                   |               |
 | Photo of event location                  |               |
-|------------------------------------------|---------------|
 
 
 
@@ -103,7 +97,6 @@
 | Store event detail, user info, pool waiting list               | Event         |
 | Retrieve even details, user info, pool waiting list            | Entrant       |
 | Monitor dp updates (event updates, user updates, pool updates) | Pool          |
-|----------------------------------------------------------------|---------------|
 
 ### UsersDB
 |        Responsibilities          | Collaborators |
@@ -119,7 +112,6 @@
 | facility photo (only organizer)  |               |
 | profile photo (entrant)          |               |
 | Notification Preferences         |               |
-|----------------------------------|---------------|
 
 
 
@@ -130,18 +122,15 @@
 |---------------------------------|---------------|
 | Text Description                | Entrant       |
 | Sends based on user preference  | EventDB       |
-|---------------------------------|---------------|
 
 ### QRCode
 |              Responsibilities              | Collaborators |
 |--------------------------------------------|---------------|
 | generate QR code                           | Event         |
 | Allow user to scan QR to view / join event | Entrant       |
-|--------------------------------------------|---------------|
 
 ### Geolocation
 |              Responsibilities              | Collaborators |
 |--------------------------------------------|---------------|
 | Verify location of where users join        | Entrant       |
 | display location on map                    | Event         |
-|--------------------------------------------|---------------|
