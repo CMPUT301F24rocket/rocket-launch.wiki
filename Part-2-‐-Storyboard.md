@@ -18,7 +18,8 @@
 ![Admin_Events](https://github.com/user-attachments/assets/633fb8ad-0dab-474d-9d1f-1856cc1787e8)
 
 ## Admin Profiles
-![Admin_Profiles](https://github.com/user-attachments/assets/d52f07d0-6d3e-4f99-9de0-854e78c8066b)
+![Admin_Profiles](https://github.com/user-attachments/assets/be4c68b4-b127-42e3-80b4-1d5413db025b)
+
 
 ## Admin Images
 ![Admin_Images](https://github.com/user-attachments/assets/235abc31-df6f-49d3-9d4a-fb00c58353ad)
