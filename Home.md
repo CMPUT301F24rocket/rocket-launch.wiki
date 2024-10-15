@@ -2,6 +2,8 @@ Welcome to the rocket-launch wiki!
 
 [Project Problem Description F2024](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)
 
+The Event Lottery Application allows users to sign up for popular community center events through a lottery system, ensuring fair access for everyone without the pressure of early bird registration.  
+
 
 ## Members:
 
