@@ -1,4 +1,4 @@
-## MEMBERS:
+## Members:
 
 | CCID       | Github Username |
 |------------|-----------------|
