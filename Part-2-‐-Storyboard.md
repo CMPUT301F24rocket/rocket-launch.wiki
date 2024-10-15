@@ -20,6 +20,11 @@
 ## Admin Profiles
 ![Admin_Profiles](https://github.com/user-attachments/assets/be4c68b4-b127-42e3-80b4-1d5413db025b)
 
-
 ## Admin Images
-![Admin_Images](https://github.com/user-attachments/assets/235abc31-df6f-49d3-9d4a-fb00c58353ad)
+![Admin_Images](https://github.com/user-attachments/assets/73bbb8aa-dc7a-4b85-b0a2-25e3305113af)
+
+## Admin QR Data
+![Admin_QR Data](https://github.com/user-attachments/assets/f1318ebf-9fa3-479d-bf1e-ca9ae2e817e4)
+
+## Admin Facilities
+![Admin_Facilities](https://github.com/user-attachments/assets/93c880a4-62f2-480e-a9e9-8f379ed28fbc)
