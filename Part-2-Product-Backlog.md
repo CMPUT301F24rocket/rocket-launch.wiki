@@ -3,6 +3,8 @@
 **Risk Level**: low, medium, high
 **Story Points**: scale from 1:10, 1 being least challenging and 10 being the most challenging
 
+This backlog is not final, risk level and story points are subject to change as the project continues. 
+
 ## Users / Entrants
 
 | User Story Code | User Story Description | Risk Level | Story Points |
