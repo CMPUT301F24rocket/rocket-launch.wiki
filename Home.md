@@ -18,7 +18,7 @@ The Event Lottery Application allows users to sign up for popular community cent
 
 
 ## Project Milestones:
-* Part 1 (October 1, 2024):[team.txt](https://github.com/CMPUT301F24rocket/rocket-launch/blob/main/doc/team.txt)
+* Part 1 (October 1, 2024): [team.txt](https://github.com/CMPUT301F24rocket/rocket-launch/blob/main/doc/team.txt)
 
 
         
