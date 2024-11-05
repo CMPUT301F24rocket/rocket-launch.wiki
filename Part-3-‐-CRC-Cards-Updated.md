@@ -29,14 +29,14 @@
 ### Pool 
 |                    Responsibilities                | Collaborators |
 |----------------------------------------------------|---------------|
-| Contains waiting list of entrants                  | Entrant       |
+| Contains waiting list of entrants                  | User          |
 | Choose number of entrants to be invited to sign up | Firebase      |
 | Send notifications automatically                   |               |
 
 ### Event
 |            Responsibilities              | Collaborators |
 |------------------------------------------|---------------|
-| describes event occuring at a facility   | Organizer     |
+| describes event occuring at a facility   | User          |
 | Event name                               |               |
 | Start Time                               |               |
 | End time                                 |               |
@@ -44,15 +44,19 @@
 | Number of participants                   |               |
 | Photo of event location                  |               |
 
-
-
+### Firebase
+|            Responsibilities              | Collaborators |
+|------------------------------------------|---------------|
+| stores a collection of users | |
+| each user entry contains all information about a user | |
+| stores collection of events | |
 ## Databases
 
 ### EventDB
 |                        Responsibilities                        | Collaborators |
 |----------------------------------------------------------------|---------------|
 | Store event detail, user info, pool waiting list               | Event         |
-| Retrieve even details, user info, pool waiting list            | Entrant       |
+| Retrieve even details, user info, pool waiting list            | User          |
 | Monitor dp updates (event updates, user updates, pool updates) | Pool          |
 
 ### UsersDB
@@ -80,29 +84,29 @@
 ### Notification
 |        Responsibilities         | Collaborators |
 |---------------------------------|---------------|
-| Text Description                | Entrant       |
+| Text Description                | user          |
 | Sends based on user preference  | EventDB       |
 
 ### QRCode
 |              Responsibilities              | Collaborators |
 |--------------------------------------------|---------------|
 | generate QR code                           | Event         |
-| Allow user to scan QR to view / join event | Entrant       |
+| Allow user to scan QR to view / join event | User          |
 
 ### Geolocation
 |              Responsibilities              | Collaborators |
 |--------------------------------------------|---------------|
-| Verify location of where users join        | Entrant       |
+| Verify location of where users join        | User          |
 | display location on map                    | Event         |
 ## Users
 
 ### User
 |        Responsibilities          | Collaborators |
 |----------------------------------|---------------|
-| UsserID                          | Entrant       |
-| Name                             | Organizer     |
-| Email                            | Admin         |
-| Location                         | UsersDB       |
+| UsserID                          | User          |
+| Name                             | UsersDB       |
+| Email                            |               |
+| Location                         |               |
 | Profile Photo                    |               |
 | Role                             |               |
 | Notification preferences         |               |
@@ -153,7 +157,7 @@
 | Remove event                                      | Event         |
 | view list of all events                           | User          |
 | remove organizers that violate app policies       | QRCode        |
-| remove users that violate app policies            | Organizer     |
+| remove users that violate app policies            |               |
 | view list of all profiles                         |               |
 | browse list of all images                         |               |
 | remove event images if they violate app policies  |               |
@@ -174,7 +178,7 @@
 ### Event
 |            Responsibilities              | Collaborators |
 |------------------------------------------|---------------|
-| describes event occuring at a facility   | Organizer     |
+| describes event occuring at a facility   | User          |
 | Event name                               |               |
 | Start Time                               |               |
 | End time                                 |               |
@@ -183,49 +187,22 @@
 | Photo of event location                  |               |
 
 
-
-## Databases
-
-### EventDB
-|                        Responsibilities                        | Collaborators |
-|----------------------------------------------------------------|---------------|
-| Store event detail, user info, pool waiting list               | Event         |
-| Retrieve even details, user info, pool waiting list            | Entrant       |
-| Monitor dp updates (event updates, user updates, pool updates) | Pool          |
-
-### UsersDB
-|        Responsibilities          | Collaborators |
-|----------------------------------|---------------|
-| UserID                           | User          |
-| Name                             |               |
-| Email                            |               |
-| Location                         |               |
-| Device ID                        |               |
-| Role (entrant, organizer, admin) |               |
-| EventsJoined                     |               |
-| EventsCreated (only organizer)   |               |
-| facility photo (only organizer)  |               |
-| profile photo (entrant)          |               |
-| Notification Preferences         |               |
-
-
-
 ## Miscellaneous
 
 ### Notification
 |        Responsibilities         | Collaborators |
 |---------------------------------|---------------|
-| Text Description                | Entrant       |
+| Text Description                | User          |
 | Sends based on user preference  | EventDB       |
 
 ### QRCode
 |              Responsibilities              | Collaborators |
 |--------------------------------------------|---------------|
 | generate QR code                           | Event         |
-| Allow user to scan QR to view / join event | Entrant       |
+| Allow user to scan QR to view / join event | User          |
 
 ### Geolocation
 |              Responsibilities              | Collaborators |
 |--------------------------------------------|---------------|
-| Verify location of where users join        | Entrant       |
+| Verify location of where users join        | user          |
 | display location on map                    | Event         |
