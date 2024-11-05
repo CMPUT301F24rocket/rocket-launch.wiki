@@ -18,13 +18,20 @@ The Event Lottery Application allows users to sign up for popular community cent
 
 
 ## Project Milestones:
-* Part 1 (October 1, 2024):
+* ### Part 1 (October 1, 2024):
   - [team.txt](https://github.com/CMPUT301F24rocket/rocket-launch/blob/main/doc/team.txt)
-* Part 2 (October 15, 2024):
+* ### Part 2 (October 15, 2024):
   - [CRC Cards](https://github.com/CMPUT301F24rocket/rocket-launch/wiki/Part-2-%E2%80%90-CRC-Cards)
   - [Product Backlog](https://github.com/CMPUT301F24rocket/rocket-launch/wiki/Part-2-%E2%80%90-Product-Backlog)
   - [Storyboard](https://github.com/CMPUT301F24rocket/rocket-launch/wiki/Part-2-%E2%80%90-Storyboard)
   - [Kanban board](https://github.com/orgs/CMPUT301F24rocket/projects/1)
+* ### Part 3 (November 8, 2024)
+  #### Addressed feedback from part 2
+  - [Updated CRC Cards]
+  - [Updated Product Backlog](https://github.com/orgs/CMPUT301F24rocket/projects/1/views/3)
+  - [Updated Storyboard]
 
-
-        
+  #### Part 3 Additions
+  - [UML Diagram]
+  - [Product Backlog](https://github.com/orgs/CMPUT301F24rocket/projects/1/views/3)
+  ...
