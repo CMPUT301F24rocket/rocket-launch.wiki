@@ -44,12 +44,7 @@
 | Number of participants                   |               |
 | Photo of event location                  |               |
 
-### Firebase
-|            Responsibilities              | Collaborators |
-|------------------------------------------|---------------|
-| stores a collection of users | |
-| each user entry contains all information about a user | |
-| stores collection of events | |
+
 ## Databases
 
 ### EventDB
@@ -58,12 +53,13 @@
 | Store event detail, user info, pool waiting list               | Event         |
 | Retrieve even details, user info, pool waiting list            | User          |
 | Monitor dp updates (event updates, user updates, pool updates) | Pool          |
+|                                                                | Firebase |
 
 ### UsersDB
 |        Responsibilities          | Collaborators |
 |----------------------------------|---------------|
 | UserID                           | User          |
-| Name                             |               |
+| Name                             | Firebase      |
 | Email                            |               |
 | Location                         |               |
 | Device ID                        |               |
@@ -74,10 +70,13 @@
 | profile photo (entrant)          |               |
 | Notification Preferences         |               |
 
-### FirebaseDB
-|        Responsibilities          | Collaborators |
-|----------------------------------|---------------|
-|
+### Firebase
+|            Responsibilities              | Collaborators |
+|------------------------------------------|---------------|
+| stores a collection of users | |
+| each user entry contains all information about a user | |
+| stores collection of events | |
+
 
 ## Miscellaneous
 
