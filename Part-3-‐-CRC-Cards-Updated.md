@@ -37,12 +37,7 @@
 |            Responsibilities              | Collaborators |
 |------------------------------------------|---------------|
 | describes event occuring at a facility   | User          |
-| Event name                               |               |
-| Start Time                               |               |
-| End time                                 |               |
-| Event Description                        |               |
-| Number of participants                   |               |
-| Photo of event location                  |               |
+| Contains information about each event    | |
 
 
 ## Databases
@@ -58,17 +53,9 @@
 ### UsersDB
 |        Responsibilities          | Collaborators |
 |----------------------------------|---------------|
-| UserID                           | User          |
-| Name                             | Firebase      |
-| Email                            |               |
-| Location                         |               |
-| Device ID                        |               |
-| Role (entrant, organizer, admin) |               |
-| EventsJoined                     |               |
-| EventsCreated (only organizer)   |               |
-| facility photo (only organizer)  |               |
-| profile photo (entrant)          |               |
-| Notification Preferences         |               |
+| Contains information about user  |  User         |
+| | Firebase |
+
 
 ### Firebase
 |            Responsibilities              | Collaborators |
@@ -97,73 +84,6 @@
 |--------------------------------------------|---------------|
 | Verify location of where users join        | User          |
 | display location on map                    | Event         |
-## Users
-
-### User
-|        Responsibilities          | Collaborators |
-|----------------------------------|---------------|
-| UsserID                          | User          |
-| Name                             | UsersDB       |
-| Email                            |               |
-| Location                         |               |
-| Profile Photo                    |               |
-| Role                             |               |
-| Notification preferences         |               |
-| edit user information            |               |
-| edit notification preferences    |               |
-| remove / edit profile picture    |               |
-
-### Entrant
-|            Responsibilities              | Collaborators  |
-|------------------------------------------|----------------|
-| Entrant name                             | Pool           |
-| email                                    | EventLotteryDB |
-| Location                                 | QRCode         |
-| Profile Photo                            | User           |
-| Enrolled events                          |                |
-| Notification List                        |                |
-| join / unjoin a pool                     |                |
-| edit personal information                |                |
-| upload, edit, remove profile photo       |                |
-| recieve notifcation on lottry win / loss |                |
-| accept / decline invitation              |                |
-| scan qr code to view / join event        |                |
-| create / login with device ID            |                |
-
-### Organizer
-|                Responsibilities                   | Collaborators |
-|---------------------------------------------------|---------------|
-| List of entrants in pool                          | QRCode        |
-| List of accepted entrants                         | Pool          |
-| List of Declined entrants                         | Event         |
-| View map of where entrants joined from            |               |
-| send notification to chose entrants               |               |
-| send notification to all entrants on waiting list |               |
-| send notification to all cancelled entrants       |               |
-| send notification to all selected entrants        |               |
-| generate and control new events                   |               |
-| generate QR code for event                        |               |
-| control pool size                                 |               |
-| set deadline / draw date                          |               |
-| upload, edit event poster                         |               |
-| Draw specified number of entrants from pool       |               |
-| Draw replacement if entrant declines invitation   |               |
-| Remove Entrants from pool                         |               |
-
-### Admin
-|                Responsibilities                   | Collaborators |
-|---------------------------------------------------|---------------|
-| Remove event                                      | Event         |
-| view list of all events                           | User          |
-| remove organizers that violate app policies       | QRCode        |
-| remove users that violate app policies            |               |
-| view list of all profiles                         |               |
-| browse list of all images                         |               |
-| remove event images if they violate app policies  |               |
-| remove user profile photo if it violates policies |               |
-| remove QR code data associated with events        |               |
-
-
 
 ## Event classes
 
@@ -178,12 +98,7 @@
 |            Responsibilities              | Collaborators |
 |------------------------------------------|---------------|
 | describes event occuring at a facility   | User          |
-| Event name                               |               |
-| Start Time                               |               |
-| End time                                 |               |
-| Event Description                        |               |
-| Number of participants                   |               |
-| Photo of event location                  |               |
+| contains relevent info (start time etc)  | |
 
 
 ## Miscellaneous
