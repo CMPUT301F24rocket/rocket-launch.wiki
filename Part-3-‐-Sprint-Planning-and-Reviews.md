@@ -54,6 +54,7 @@
 ###   Observations and Improvements:
 **Successes:**
 * QR functionality working
+* Created test cases
 * Admin UI/XML set up
 * Expanded Firebase capabilities (purchased Premium)
 * Continued improvements on app functionality
