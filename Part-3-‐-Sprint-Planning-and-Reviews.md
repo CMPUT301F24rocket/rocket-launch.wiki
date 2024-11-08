@@ -7,10 +7,21 @@
   * For Entrants: Implement essential interactions with the event waiting list, profile creation, and basic notifications
   * For Organizers: Focus on creating events, managing waiting lists, and sending initial notifications
 ## Sprint Review - Tue, Nov 5
+
+**Members present:**
+
+- [x] Chetan
+- [x] Kaiden
+- [x] Nathan
+- [x] Rachel
+- [x] Griffin
+- [x] Pouyan
+
 ###   Observations and Improvements:
-Successes:
+**Successes:**
 * Team built key user interfaces and basic features, setting a good foundation for Entrant and Organizer roles
-Future Focus:
+
+**Future Focus:**
 * Were informed by TA that despite being a halfway checkpoint, admin should also have UI/XML done alongside basic Entrant/Organizer functionality
 * Improved clarity around task assignments
 
