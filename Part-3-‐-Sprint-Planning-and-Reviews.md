@@ -24,5 +24,6 @@
 **Future Focus:**
 * Were informed by TA that despite being a halfway checkpoint, admin should also have UI/XML done alongside basic Entrant/Organizer functionality
 * Improved clarity around task assignments
-
+* Make greater effort to maintain record of Sprint planning and reviews
+  * Improve documentation if necessarry
 
