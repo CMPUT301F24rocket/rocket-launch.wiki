@@ -22,7 +22,7 @@
 
 ###   Observations and Improvements:
 **Successes:**
-* Team built key user interfaces and basic features, setting a good foundation for Entrant and Organizer roles
+* Team built key user interfaces and basic features, setting foundation for Entrant and Organizer roles
 
 **Future Focus:**
 * Were informed by TA that despite being a halfway checkpoint, admin should also have UI/XML done alongside basic Entrant/Organizer functionality
