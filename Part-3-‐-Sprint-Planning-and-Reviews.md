@@ -8,7 +8,7 @@
   * For Organizers: Focus on creating events, managing waiting lists, and sending initial notifications
 * Merge Story Board styles between hand-drawn and Figma, and update diagrams where necessary
 
-## Sprint Review - Tue, Nov 5
+## Sprint Review - Tue, Nov 5 (Lab)
 
 **Members present:**
 
