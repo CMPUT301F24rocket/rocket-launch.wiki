@@ -27,7 +27,7 @@ The Event Lottery Application allows users to sign up for popular community cent
   - [Kanban board](https://github.com/orgs/CMPUT301F24rocket/projects/1)
 * ### Part 3 (November 8, 2024)
   #### Addressed feedback from part 2
-  - [Updated CRC Cards]
+  - [Updated CRC Cards](https://github.com/CMPUT301F24rocket/rocket-launch/wiki/Part-3-%E2%80%90-CRC-Cards-Updated)
   - [Updated Product Backlog](https://github.com/orgs/CMPUT301F24rocket/projects/1/views/3)
   - [Updated Storyboard]
 
