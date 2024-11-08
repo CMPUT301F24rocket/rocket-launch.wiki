@@ -36,6 +36,7 @@
   * Focus primarily on Entrant and Organizer functionality as high priorities
 * At the very least, have basic Admin UI/XML setup for halfway checkpoint, upon being notified that all roles should have at the very least UI functionality
 * Merge Story Board styles between hand-drawn and Figma, and update diagrams where necessary
+* Begin Sprint recording and documentation
 * Address other deliverables
 
 ## Sprint Review
@@ -51,6 +52,12 @@
 
 ###   Observations and Improvements:
 **Successes:**
+* QR functionality working
+* Admin UI/XML set up
+* Expanded Firebase capabilities (purchased Premium)
+* Continued improvements on app functionality
+* Maintained record and documentation of Sprint planning & review
+
 
 **Future Focus:**
 
