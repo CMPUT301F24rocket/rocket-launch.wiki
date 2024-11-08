@@ -6,6 +6,8 @@
 * Develop foundational functionality for both Entrant and Organizer roles 
   * For Entrants: Implement essential interactions with the event waiting list, profile creation, and basic notifications
   * For Organizers: Focus on creating events, managing waiting lists, and sending initial notifications
+* Merge Story Board styles between hand-drawn and Figma and update diagrams
+
 ## Sprint Review - Tue, Nov 5
 
 **Members present:**
@@ -28,4 +30,27 @@
   * Improve documentation if necessary
 
 # Sprint #2 - Planning:
+## Tue, Nov 5 - Fri, Nov 8 (Deadline for Project Part 3)
+**Sprint Goal:**
+* Continue working on app’s functionality for the Project Part 3 Half-Way Checkpoint
+  * Focus primarily on Entrant and Organizer functionality as high priorities
+* At the very least, have basic Admin UI/XML setup for halfway checkpoint, upon being notified that all roles should have at the very least UI functionality
+* Merge Story Board styles between hand-drawn and Figma and update diagrams
+* Address other deliverables
+
+## Sprint Review - Tue, Nov 5
+
+**Members present:**
+
+- [x] Chetan
+- [x] Kaiden
+- [x] Nathan
+- [x] Rachel
+- [x] Griffin
+- [x] Pouyan
+
+###   Observations and Improvements:
+**Successes:**
+
+**Future Focus:**
 
