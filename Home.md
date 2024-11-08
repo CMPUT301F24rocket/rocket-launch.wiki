@@ -29,7 +29,7 @@ The Event Lottery Application allows users to sign up for popular community cent
   #### Addressed feedback from part 2
   - [Updated CRC Cards](https://github.com/CMPUT301F24rocket/rocket-launch/wiki/Part-3-%E2%80%90-CRC-Cards-Updated)
   - [Updated Product Backlog](https://github.com/orgs/CMPUT301F24rocket/projects/1/views/3)
-  - [Updated Storyboard]
+  - [Updated Storyboard](https://github.com/CMPUT301F24rocket/rocket-launch/wiki/Part-3-story-board-updates)
 
   #### Part 3 Additions
   - [Sprint Planning and Reviews](https://github.com/CMPUT301F24rocket/rocket-launch/wiki/Part-3-%E2%80%90-Sprint-Planning-and-Reviews)
