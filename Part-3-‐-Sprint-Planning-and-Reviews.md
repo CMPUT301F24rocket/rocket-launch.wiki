@@ -27,3 +27,5 @@
 * Make greater effort to maintain record of Sprint planning and reviews
   * Improve documentation if necessary
 
+# Sprint #2 - Planning:
+
