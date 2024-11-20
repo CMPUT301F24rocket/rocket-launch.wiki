@@ -41,6 +41,7 @@
 * Address other deliverables
 
 # Sprint #2 - Review:
+## Tue, Nov 19 (Lab)
 
 **Members present:**
 
@@ -63,3 +64,20 @@
 
 **Future Focus:**
 
+# Sprint #3 - Planning:
+## Tue, Nov 19 - Mon, Nov 25
+**Sprint Goal:**
+*brainstorm a unique feature that "goes the extra mile"
+  * complaint form?
+  * ask for review or feedback
+* get notifications to work, organizers consent, 
+* map
+* event poster  upload
+* user image upload
+* get admin to browse database lists
+* entrants to flag events as violating policies, complaint form
+* add complaint form to admin
+* merge figma templates, update storyboard (low priority)
+* update the uml diagram
+* set up more tests
+* set up javadocs as needed
