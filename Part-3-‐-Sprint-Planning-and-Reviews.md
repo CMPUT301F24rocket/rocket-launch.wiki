@@ -69,15 +69,23 @@ _**Future Focus:**_
 _**Sprint Goal:**_
 
 Things to do:
+**Entrant/User:
+* entrants to flag events as violating policies, complaint form
+* user image upload
+* get notifications to work (high priority)
+
+General:
 * brainstorm a unique feature that "goes the extra mile"
   * complaint form?
   * ask for review or feedback?
-* get notifications to work, organizers consent
-* map
+* get map/location working
+
+Organizer:
 * event poster upload
-* user image upload
+
+Admin:
 * get admin to browse database lists
-* entrants to flag events as violating policies, complaint form
+
 * add complaint form to admin
 * merge figma templates, update storyboard (low priority)
 * update the uml diagram
