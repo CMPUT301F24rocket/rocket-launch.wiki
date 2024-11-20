@@ -67,7 +67,7 @@
 # Sprint #3 - Planning:
 ## Tue, Nov 19 - Mon, Nov 25
 **Sprint Goal:**
-*brainstorm a unique feature that "goes the extra mile"
+* brainstorm a unique feature that "goes the extra mile"
   * complaint form?
   * ask for review or feedback
 * get notifications to work, organizers consent, 
