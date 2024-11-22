@@ -83,8 +83,8 @@ _**Sprint Goal:**_
 
 * General:
   * brainstorm a unique feature that "goes the extra mile"
-    * complaint form?
-    * ask for review or feedback?
+    * complaint form
+    * ask for review or feedback
   * get map/location working
   * merge figma templates, update storyboard (low priority)
   * update the uml diagram
