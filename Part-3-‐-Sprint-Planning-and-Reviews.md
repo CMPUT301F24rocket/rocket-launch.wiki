@@ -68,8 +68,6 @@ _**Future Focus:**_
 ## Tue, Nov 19 - Mon, Nov 25
 _**Sprint Goal:**_
 
-* Things to do:
-
 * Entrant/User:
   * entrants to flag events as violating policies, complaint form
   * user image upload
