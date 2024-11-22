@@ -70,7 +70,7 @@ _**Sprint Goal:**_
 
 Things to do:
 
-**Entrant/User:
+Entrant/User:
 * entrants to flag events as violating policies, complaint form
 * user image upload
 * get notifications to work (high priority)
