@@ -73,22 +73,21 @@ Things to do:
 * entrants to flag events as violating policies, complaint form
 * user image upload
 * get notifications to work (high priority)
-
-General:
-* brainstorm a unique feature that "goes the extra mile"
-  * complaint form?
-  * ask for review or feedback?
-* get map/location working
+* figure out when entrant will be sampled for the event (automatic or manual)
 
 Organizer:
 * event poster upload
 
 Admin:
 * get admin to browse database lists
-
 * add complaint form to admin
+
+General:
+* brainstorm a unique feature that "goes the extra mile"
+  * complaint form?
+  * ask for review or feedback?
+* get map/location working
 * merge figma templates, update storyboard (low priority)
 * update the uml diagram
 * set up more tests/update tests, as variables have been changed
 * set up javadocs as needed
-* figure out when entrant will be sampled for the event (automatic or manual)
