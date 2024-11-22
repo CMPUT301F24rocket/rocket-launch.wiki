@@ -70,20 +70,20 @@ _**Sprint Goal:**_
 
 Things to do:
 
-*Entrant/User:
+* Entrant/User:
   * entrants to flag events as violating policies, complaint form
   * user image upload
   * get notifications to work (high priority)
   * figure out when entrant will be sampled for the event (automatic or manual)
 
-*Organizer:
+* Organizer:
   * event poster upload
 
-*Admin:
+* Admin:
   * get admin to browse database lists
   * add complaint form to admin
 
-*General:
+* General:
   * brainstorm a unique feature that "goes the extra mile"
    * complaint form?
     * ask for review or feedback?
