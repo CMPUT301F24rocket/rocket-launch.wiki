@@ -105,10 +105,6 @@ _**Members present:**_
 
 ###   Observations and Improvements:
 _**Successes:**_
-* Team built key user interfaces and basic features, setting foundation for Entrant and Organizer roles
+
 
 _**Future Focus:**_
-* Were informed by TA that despite being a halfway checkpoint, admin should also have UI/XML done alongside basic Entrant/Organizer functionality
-* Improved clarity around task assignments
-* Make greater effort to maintain record of Sprint planning and reviews
-  * Improve documentation if necessary
