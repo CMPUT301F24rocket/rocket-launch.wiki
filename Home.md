@@ -36,3 +36,4 @@ The Event Lottery Application allows users to sign up for popular community cent
   - [Object‐Oriented Design (UML Diagram)](https://github.com/CMPUT301F24rocket/rocket-launch/wiki/Part-3-%E2%80%90-Object%E2%80%90Oriented-Design-(UML))
   - [Product Backlog](https://github.com/orgs/CMPUT301F24rocket/projects/1/views/3)
   
+* ### Part 4
