@@ -37,7 +37,7 @@ The Event Lottery Application allows users to sign up for popular community cent
   - [Product Backlog](https://github.com/orgs/CMPUT301F24rocket/projects/1/views/3)
   
 * ### Part 4
-  #### Addressed feedback from part 2
+  #### Addressed feedback from part 3
   - [Updated UML](https://github.com/CMPUT301F24rocket/rocket-launch/wiki/Part-4-UML)
   - [Sprint Planning and Reviews Updates](https://github.com/CMPUT301F24rocket/rocket-launch/wiki/Part-4-%E2%80%90-Sprint-Planning-and-Reviews-Updates)
-  - 
+  - [Story Board](https://github.com/CMPUT301F24rocket/rocket-launch/wiki/Part-4-%E2%80%90-Storyboard-Updates) 
