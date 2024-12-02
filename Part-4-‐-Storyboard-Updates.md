@@ -8,4 +8,4 @@
 
 # Admin
 
-![Project Part 4 - UI Storyboard (3)](https://github.com/user-attachments/assets/7217c344-871b-4ce7-9c1f-062dc9217a86)
+![Project Part 4 - UI Storyboard (4)](https://github.com/user-attachments/assets/092e6b97-c9bb-417f-9ea6-844ee5a6dcef)
