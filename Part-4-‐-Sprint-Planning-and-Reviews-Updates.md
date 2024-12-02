@@ -89,9 +89,9 @@ _**Sprint Goal:**_
   * set up javadocs as needed
 
 # Sprint #3 - Review:
-## Tue, Nov 26 (Lab) - Dec 2nd
+## Tue, Nov 26 (Lab) - Mon Dec 2nd (Due Date)
 
-_**Members present:**_
+_**Members present for lab:**_
 
 - [x] Chetan
 - [x] Kaiden
@@ -106,4 +106,5 @@ _**Successes:**_
  * geolocation on organizers side is functional
  * fixed edit event and event photo upload
  * achieved ability to delete from the5 various categories for Admin
- * Updated App thumbnail/icon 
+ * updated App thumbnail/icon 
+ * rehearse our parts for presentation
