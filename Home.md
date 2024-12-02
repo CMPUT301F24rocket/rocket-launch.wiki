@@ -37,7 +37,9 @@ The Event Lottery Application allows users to sign up for popular community cent
   - [Product Backlog](https://github.com/orgs/CMPUT301F24rocket/projects/1/views/3)
   
 * ### Part 4
-  #### Addressed feedback from part 3
+  #### Addressed feedback from part 3: 
+  - Fully functioning app with updated and improved Javadoc. All test cases are now runnable, and the class diagram represents the current (and final) code state. Storyboard sequences are complete, and the backlog contains the timeline and doer of each user story and each specific task. Extra features, including the feedback form, ultra-comprehensive maps, and many other small improvements set Launch apart from its competitors.
+
   - [Updated UML](https://github.com/CMPUT301F24rocket/rocket-launch/wiki/Part-4-UML)
   - [Sprint Planning and Reviews Updates](https://github.com/CMPUT301F24rocket/rocket-launch/wiki/Part-4-%E2%80%90-Sprint-Planning-and-Reviews-Updates)
   - [Story Board](https://github.com/CMPUT301F24rocket/rocket-launch/wiki/Part-4-%E2%80%90-Storyboard-Updates) 
