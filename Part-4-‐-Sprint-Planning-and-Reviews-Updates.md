@@ -89,7 +89,7 @@ _**Sprint Goal:**_
   * set up javadocs as needed
 
 # Sprint #3 - Review:
-## Tue, Nov 26 (Lab)
+## Tue, Nov 26 (Lab) - Dec 2nd
 
 _**Members present:**_
 
