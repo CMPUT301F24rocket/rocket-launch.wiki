@@ -61,9 +61,6 @@ _**Successes:**_
 * Continued improvements on app functionality
 * Maintained record and documentation of Sprint planning & review
 
-
-_**Future Focus:**_
-
 # Sprint #3 - Planning:
 ## Tue, Nov 19 - Mon, Nov 25
 _**Sprint Goal:**_
@@ -105,6 +102,8 @@ _**Members present:**_
 
 ###   Observations and Improvements:
 _**Successes:**_
-
-
-_**Future Focus:**_
+ * add the feedback form with five star rating system
+ * geolocation on organizers side is functional
+ * fixed edit event and event photo upload
+ * achieved ability to delete from the5 various categories for Admin
+ * Updated App thumbnail/icon 
