@@ -1,1 +1,0 @@
-Part 3 ‐ Object‐Oriented Design (UML)
