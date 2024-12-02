@@ -4,7 +4,7 @@
 
 # Organizer
 
-![Updated Organizer Storyboards](https://github.com/user-attachments/assets/30936355-761b-4f62-b5c0-0ff5a05c748a)
+![Updated Organizer Storyboards](https://github.com/user-attachments/assets/9bf76a3a-e8f2-4b6d-8165-e18650d3f628)
 
 # Admin
 
